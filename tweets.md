@@ -9,7 +9,7 @@
 
 skill 的用法：让 AI 基于你的具体言行定位你在哪层、卡在哪个陷阱，不许粉饰，每条判断要用你自己的话佐证。
 
-GitHub: <repo-url>
+GitHub: https://github.com/ClawRere/self-examination-skills
 
 # 推文二（neuroplasticity-loops）
 
@@ -20,4 +20,4 @@ GitHub: <repo-url>
 
 频率胜强度。旧路靠不用而衰减，不靠意志力删除。
 
-GitHub: <repo-url>
+GitHub: https://github.com/ClawRere/self-examination-skills
